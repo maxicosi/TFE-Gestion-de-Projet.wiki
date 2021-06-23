@@ -11,12 +11,13 @@ Leurs gros projets sont généralement gérés par un outil professionnel. Mon c
 ## Projet
 
 Les écrans de saisie :
-•	Feuilles de temps (sous forme de tableau par ressource et par semaine des tâches assignées et actives) avec possibilité pour les profils spécifiques (admin) de bloquer des périodes dans le passé ou le futur – Accès : Tous
-•	Création d’une ressource – Accès : Admin
-•	Création d’un projet – Accès : PM et Admin
-•	Création des tâches du projet – Accès : PM et Admin)
-•	Création des programmes (regroupant les projets) – Accès : PM et Admin)
-•	Périodes d’activité (pour les feuilles de temps) – Accès : Admin
+
+* 	Feuilles de temps (sous forme de tableau par ressource et par semaine des tâches assignées et actives) avec possibilité pour les profils spécifiques (admin) de bloquer des périodes dans le passé ou le futur – Accès : Tous <br>
+* 	Création d’une ressource – Accès : Admin <br>
+* 	Création d’un projet – Accès : PM et Admin <br>
+* 	Création des tâches du projet – Accès : PM et Admin) <br>
+* 	Création des programmes (regroupant les projets) – Accès : PM et Admin) <br>
+* 	Périodes d’activité (pour les feuilles de temps) – Accès : Admin <br>
 
 
 ## Contraintes
