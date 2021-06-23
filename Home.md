@@ -10,6 +10,18 @@ Leurs gros projets sont généralement gérés par un outil professionnel. Mon c
 
 ## Projet
 
+A.	En termes de quantité <br>
+1. 	Utilisateurs : ils ont plus ou moins 15 utilisateurs dont 10 sont des ‘time writers’ simples (donc avec un accès limité à l’encodage de leur consommé) et 5 sont des project/resource managers. Il faut également un profil Admin pour tout pouvoir gérer (comme un project manager + les paramètres et la DB). <br>
+2. 	Projets : +/- 40 projets actifs <br>
+B.	Type d’application <br>
+Le type est un utilitaire sous forme de plateforme collaborative.
+Forme : Pas de client lourd, donc une application web serait idéale. La base de données pourrait se trouver sur un serveur de Candriam accessible par tous les utilisateurs de l’outil. <br>
+C.	Périmètre <br>
+Une seule langue : Anglais <br>
+Liste de tous les projets, tâches des projets, programmes regroupant des projets, utilisateurs et équipes projet.
+Les statistiques et reportings seront faits en Excel sur base des extraits à la demande fournis par l’outil (Nice to Have : possibilité de sauvegarder une liste de critères dans un profil ou globalement). <br>
+
+
 ### Gestion des accès :
 
 Simple et rapide : pas de gestion de mots de passes. Tout utilisateur de Chrome est reconnu (ou non) selon l’identifiant utilisé sous Chrome (dans le réseau Candriam) si possible ou dans un cookie. Et s’il est présent dans la DB, un type d’accès lui est assigné. <br>
