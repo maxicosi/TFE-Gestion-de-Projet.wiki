@@ -12,10 +12,10 @@ Leurs gros projets sont généralement gérés par un outil professionnel. Mon c
 
 A.	En termes de quantité <br>
 1. 	Utilisateurs : ils ont plus ou moins 15 utilisateurs dont 10 sont des ‘time writers’ simples (donc avec un accès limité à l’encodage de leur consommé) et 5 sont des project/resource managers. Il faut également un profil Admin pour tout pouvoir gérer (comme un project manager + les paramètres et la DB). <br>
-2. 	Projets : +/- 40 projets actifs <br>
+2. 	Projets : +/- 40 projets actifs <br><br>
 B.	Type d’application <br>
 Le type est un utilitaire sous forme de plateforme collaborative.
-Forme : Pas de client lourd, donc une application web serait idéale. La base de données pourrait se trouver sur un serveur de Candriam accessible par tous les utilisateurs de l’outil. <br>
+Forme : Pas de client lourd, donc une application web serait idéale. La base de données pourrait se trouver sur un serveur de Candriam accessible par tous les utilisateurs de l’outil. <br><br>
 C.	Périmètre <br>
 Une seule langue : Anglais <br>
 Liste de tous les projets, tâches des projets, programmes regroupant des projets, utilisateurs et équipes projet.
