@@ -74,6 +74,7 @@ _Critère d'acceptation :_ <br>
 Cette user story est considérée comme finie quand un utilisateur pourra trier les informations précédente à partir du header du tableau d'affichage des projets.
 
 </details>
+
 ---
 
 ### **_-US03.2: Filtre_**
