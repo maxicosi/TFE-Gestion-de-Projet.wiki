@@ -1,14 +1,16 @@
 ### **_-US01.1: Affichage Total_**
 
-En tant que chef de projet/manager, je voudrais pouvoir afficher une liste des projets en cours (ou terminé) de mon entreprise afin de pouvoir manager correctement le temps et les équipe consacrer aux différents projets.
+En tant que Project Manager, je voudrais pouvoir afficher une liste des projets en cours (ou terminé) de mon entreprise afin de pouvoir manager correctement le temps et les équipe consacrer aux différents projets.
 
 <details>
 <summary> Détail </summary>
 
-
+Cet affichage sera présent sur la page principale d'un Project Manager/admin, soit sa page d'accueil et détiendra des informations venant de la base de donnée concernant un listing total des projets en cours dans l'entreprise, les taches, l'équipe qui travaille dessus, le temps total passé sur le projet et les différentes tâches, ainsi que le client à qui est destiné le projet.
+Une API get Affichage sera nécessaire pour l'affichage des données 
 
 _Critère d'acceptation :_ <br>
 
+Cette user story sera considérée comme finie quand la page d'accueil possèdera un tableau reprenant toutes les informations demandées contenu dans la base de donnée.
 
 </details>
 
@@ -21,10 +23,12 @@ En tant qu'utilisateur, je voudrais pouvoir afficher une liste des projets auxqu
 <details>
 <summary> Détail </summary>
 
-
+Cet affichage sera présent sur la page principale d'un employé, soit sa page d'accueil et détiendra des informations venant de la base de donnée concernant un listing total des projets en cours auquel il est assigné, les tâches auxquels il est inscrit, le temps total qu'il a passé à travaillé sur un projet ou une tache.
+Une API get Affichage by user sera nécessaire pour aller chercher des information dans la base de donnée en fonction d'un utilisateur en particulier.
 
 _Critère d'acceptation :_ <br>
 
+Cette user story sera considérée comme finie quand la page d'accueil possèdera un tableau reprenant toutes les informations demandées contenu dans la base de donnée.
 
 </details>
 
@@ -37,42 +41,72 @@ En tant qu'utilisateur, je voudrais pouvoir me connecter afin de pouvoir vérifi
 <details>
 <summary> Détail </summary>
 
+Cette option va permettre aux utilisateurs de se connecter à un compte sur la base de donnée et ainsi lui donnée accès à ca que l'utilisateur à le droit de faire.
+Un bouton permettra de se faire rediriger vers une page de connexion contenant un formulaire où l'utilisateur pourra entrer un mail et un mot de passe. 
+Une fois le formulaire complété, l'API get utilisateur ira vérifier dans la base de donnée, si le mail et le mot de passe correspondent à une entré de la base de donnée, l'utilisateur est connecté.
 
 
 _Critère d'acceptation :_ <br>
 
+Cette user story est considérée comme finie quand un utilisateur pourra se connecter à partir de son mail et de son mot de passe.
+Nice to have:  le mot de passe pourrait être crypté 
 
 </details>
 
 ---
 
-### **_-US03: Tri_**
+### **_-US03.1: Tri_**
 
 En tant qu'utilisateur, je voudrais pouvoir trier les projets afin de m'y retrouver plus facilement.
 
 <details>
 <summary> Détail </summary>
 
-
+La fonction de tri permettra à l'utilisateur de trier les informations en fonction du nom du projet, du nom du client, nom des employés, le nom d'une tache ou encore le temps total passé par tâche ou projet.
+Le tri sera fait à partir des titres de tableau.
 
 _Critère d'acceptation :_ <br>
 
+Cette user story est considérée comme finie quand un utilisateur pourra trier les informations précédente à partir du header du tableau d'affichage des projets.
 
 </details>
+---
+
+### **_-US03.2: Filtre_**
+
+En tant qu'utilisateur, je voudrais pouvoir filtrer les projets afin de pouvoir chercher des infos précises.
+
+<details>
+<summary> Détail </summary>
+
+La fonction permettra à l'utilisateur de filtrer les informations en fonction du nom du projet, du nom du client, nom des employés, le nom d'une tache ou encore le temps total passé par tâche ou projet.
+Le filtrage ce fera à partir d'un petit emplacement de texte qui permettra, en fonction de ce que l'utilisateur écrit (mot clé ou directement le nom de l'objet qu'on cherche) de chercher une information en particulier.
+
+_Critère d'acceptation :_ <br>
+
+Cette user story est considérée comme finie quand un utilisateur pourra filtrer les informations.
+
+</details>
+
 
 ---
 
 ### **_-US04: Ajouter un projet_**
 
-En tant que Project Manager, je voudrais pouvoir rajouter un nouveau projet afin de pouvoir.
+En tant que Project Manager, je voudrais pouvoir rajouter un projet afin de pouvoir marquer le début d'un nouveau projet.
 
 <details>
 <summary> Détail </summary>
 
+Pour rajouter un projet l'utilisateur pourra rejoindre une page de formulaire via un bouton "ajouter un projet".
+le formulaire demandera des informations à propos du nom du projet, le nom du client, une description du projet, ainsi que la catégorie dans laquelle se range le projet.
 
+* Une API post Projet sera nécessaire pour envoyer les données dans la base de données.
+* Une API get client/categorie sera nécessaire pour récupérer les informations des clients et catégories existants. 
 
 _Critère d'acceptation :_ <br>
 
+Cette user story est considérée comme finie quand un utilisateur pourra créer un projet.
 
 </details>
 
@@ -80,21 +114,24 @@ _Critère d'acceptation :_ <br>
 
 ### **_-US05: Ajouter une tâche à un projet_**
 
-En tant que Project Manager, je voudrais pouvoir rajouter une tache à un projet afin de pouvoir étoffer un projet. 
+En tant que Project Manager, je voudrais pouvoir rajouter une tache à un projet afin de pouvoir diviser un projet en plusieurs tâches qui permettront de mieux comprendre comment l'aborder. 
 
 <details>
 <summary> Détail </summary>
 
-
+Un bouton permettra de rediriger l'utilisateur vers une page formulaire qui permettra de créer une nouvelle tâche.
+Pour la création d'une nouvelle tâche, on aura besoin de savoir sur quel projet elle va porter, on aura aussi besoin d'un nom et d'une description.
+L'API post tâche sera nécessaire pour envoyer les informations vers la base de données.
 
 _Critère d'acceptation :_ <br>
 
+Cette user story est considérée comme finie quand un utilisateur pourra créer une tâche.
 
 </details>
 
 ---
 
-### **_-US06: Assignation/participation à un projet_**
+### **_-US06: Assignation à un projet_**
 
 En tant que Project Manager, je voudrais pouvoir assigner un projet ou une tache à un/plusieurs employé(es) afin de pouvoir attribuer un travail à un(e) employé(e).
 
