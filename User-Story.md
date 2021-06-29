@@ -12,6 +12,7 @@ _Critère d'acceptation :_ <br>
 
 Cette user story sera considérée comme finie quand la page d'accueil possèdera un tableau reprenant toutes les informations demandées contenu dans la base de donnée.
 
+![](https://github.com/maxicosi/TFE-Gestion-de-Projet/blob/main/TFE%20page%20d'acceuil.png)
 </details>
 
 ---
@@ -29,6 +30,9 @@ Une API get Affichage by user sera nécessaire pour aller chercher des informati
 _Critère d'acceptation :_ <br>
 
 Cette user story sera considérée comme finie quand la page d'accueil possèdera un tableau reprenant toutes les informations demandées contenu dans la base de donnée.
+
+Cette page d'accueil change juste par l'affichage des projets lié à un seul employé (l'affichage du client n'étant pas très importante pour l'employé elle sera probablement retiré pour cette personne). 
+![](https://github.com/maxicosi/TFE-Gestion-de-Projet/blob/main/TFE%20page%20d'acceuil.png)
 
 </details>
 
