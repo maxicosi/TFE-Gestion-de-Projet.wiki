@@ -183,7 +183,7 @@ Un programme sera sélectionnable pour pouvoir redonner le même nom ainsi que l
 
 _Critère d'acceptation :_ <br>
 
-Cette user story est considérée comme finie quand un utilisateur peut créer un programme et si un programme existant peut être réutiliser pour créer une autre entrée dans la base de données.
+Cette user story est considérée comme finie quand un utilisateur peut créer un programme et si un programme existant peut être réutiliser pour créer une autre entrée dans la base de données. <br>
 Must have : pouvoir directement sélectionner un projet existant depuis le formulaire afin de lier l'Id du projet en question avec l'Id du programme. 
 
 </details>
