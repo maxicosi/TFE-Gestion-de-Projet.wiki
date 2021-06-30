@@ -147,6 +147,7 @@ Un Project Manager doit pouvoir décider quel employé travaille sur quoi, c'est
 
 _Critère d'acceptation :_ <br>
 
+Cette User Story sera considérée comme finie quand un Project Manager pourra assigner un employé à une tâche.
 
 </details>
 
