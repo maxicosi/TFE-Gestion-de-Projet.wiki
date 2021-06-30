@@ -143,7 +143,7 @@ En tant que Project Manager, je voudrais pouvoir assigner un projet ou une tache
 <details>
 <summary> Détail </summary>
 
-
+Un Project Manager doit pouvoir décider quel employé travaille sur quoi, c'est pourquoi sur une interface de type formulaire, il pourra choisir un employé, un projet et une tache et l'assigner à un utilisateur.
 
 _Critère d'acceptation :_ <br>
 
@@ -159,14 +159,33 @@ En tant qu'employé(e), je voudrais pouvoir enregistrer le temps que je consacre
 <details>
 <summary> Détail </summary>
 
-
+Un employé doit pouvoir montrer qu'il travail auprès de son employeur, c'est pourquoi il doit pouvoir pointer ses heures et les ajouter dans le tableau Work reliant un projet avec un tache et un employé.
+Ce sera possible via une interface formulaire dans laquelle il pourra choisir le projet ainsi que la tache, sur lesquels il a travaillé et seulement si il y est assigné. L'utilisateur pourra aussi donner la date à laquelle il a travaillé si jamais il ne l'avait pas notifié le jour même.
 
 _Critère d'acceptation :_ <br>
 
+Cette User Story sera considérée comme finie quand un utilisateur pourra envoyer le nombre d'heure qu'il a travaillé par jour.
 
 </details>
 
 ---
 
+### **_-US08: Création programme_**
 
+En tant que Project Manager, je voudrais pouvoir créer un programme pour afin de rassembler les projets dans une même branche 
+
+<details>
+<summary> Détail </summary>
+
+Le Principe de la page de création de programme est similaire à la création de projet, c'est à dire un formulaire demandant un nom et le projet concerné.
+Un programme sera sélectionnable pour pouvoir redonner le même nom ainsi que le même Id pour pouvoir associer un deuxième projet à ce programme. 
+
+_Critère d'acceptation :_ <br>
+
+Cette user story est considérée comme finie quand un utilisateur peut créer un programme et si un programme existant peut être réutiliser pour créer une autre entrée dans las base de donnée.
+Must have : pouvoir directement sélectionner un projet existant depuis le formulaire afin de lier l'Id du projet en question avec l'Id du programme. 
+
+</details>
+
+---
 
